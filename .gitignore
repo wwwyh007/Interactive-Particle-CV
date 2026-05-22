@@ -1,0 +1,9 @@
+.vs/
+out/
+build/
+CMakeSettings.json
+*.exe
+*.dll
+*.pdb
+*.obj
+*.ilk
