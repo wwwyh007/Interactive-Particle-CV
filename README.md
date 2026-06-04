@@ -7,7 +7,7 @@
 [![Interactive AI Particle Engine V2 demo](assets/demo/interactive-particle-cv-v2-cover.jpg)](assets/demo/interactive-particle-cv-v2-demo.mp4)
 
 **Demo video**: [Watch the local MP4 demo](assets/demo/interactive-particle-cv-v2-demo.mp4)  
-**YouTube**: Coming soon. Replace this line with your YouTube demo URL after uploading.
+**YouTube**: [Watch the V2 demo](https://youtu.be/gIxpHt7VN78)
 
 ## 项目亮点
 

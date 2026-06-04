@@ -10,6 +10,9 @@ I built an interactive AI particle engine in C++ using OpenGL, GLSL, OpenCV DNN,
 
 The system tracks hand gestures from a webcam and turns pinch / fist / open-hand motion into real-time particle physics. In V2, I improved the project with adaptive ROI tracking, smoother visual transitions, face false-positive filtering, better gesture semantics, and cleaner CMake/vcpkg setup.
 
+YouTube:
+https://youtu.be/gIxpHt7VN78
+
 GitHub:
 https://github.com/wwwyh007/Interactive-Particle-CV/tree/v2-analysis-improvements
 
