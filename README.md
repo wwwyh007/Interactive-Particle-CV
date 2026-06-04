@@ -4,6 +4,11 @@
 
 > 当前分支是 **V2 分析改进版**：在原始版本基础上，重点增强了手部识别稳定性、真实场景容错、捏合/握拳交互手感和粒子过渡观赏性。原始版本保留在 `main` 分支。
 
+[![Interactive AI Particle Engine V2 demo](assets/demo/interactive-particle-cv-v2-cover.jpg)](assets/demo/interactive-particle-cv-v2-demo.mp4)
+
+**Demo video**: [Watch the local MP4 demo](assets/demo/interactive-particle-cv-v2-demo.mp4)  
+**YouTube**: Coming soon. Replace this line with your YouTube demo URL after uploading.
+
 ## 项目亮点
 
 - **实时手势交互**：使用 OpenCV DNN 读取 ONNX 手部关键点模型，支持拇指/食指捏合与握拳控制。
@@ -84,13 +89,27 @@ vcpkg install opencv glfw3 glad --triplet x64-windows
 ```text
 .
 ├── assets/
+│   ├── demo/
+│   │   ├── interactive-particle-cv-v2-cover.jpg
+│   │   ├── interactive-particle-cv-v2-demo.mp4
+│   │   └── interactive-particle-cv-v2-social-preview.jpg
 │   ├── hand_landmark.onnx
 │   └── haarcascade_frontalface_default.xml
+├── docs/
+│   └── promo/
+│       └── youtube-and-github-copy.md
 ├── src/
 │   └── main.cpp
 ├── CMakeLists.txt
 └── README.md
 ```
+
+## 发布素材
+
+- README 封面图：`assets/demo/interactive-particle-cv-v2-cover.jpg`
+- GitHub Social Preview 图：`assets/demo/interactive-particle-cv-v2-social-preview.jpg`
+- GitHub / YouTube 文案：`docs/promo/youtube-and-github-copy.md`
+- Demo 视频：`assets/demo/interactive-particle-cv-v2-demo.mp4`
 
 ## 资源来源
 
